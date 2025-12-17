@@ -14,7 +14,7 @@ const app = express();
 app.use(cors({
   origin: process.env.NODE_ENV === 'production' 
     ? process.env.FRONTEND_URL 
-    : 'http://localhost:5173',
+    : 'http://13.61.190.62:3000',
   credentials: true
 }));
 app.use(express.json());
